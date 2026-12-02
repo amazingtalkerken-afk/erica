@@ -8,10 +8,35 @@
     body { font-family: -apple-system, sans-serif; max-width: 520px; margin: 40px auto; padding: 0 20px; background: #f3f5f2; color: #1b2620; }
     h1 { font-size: 1.4rem; margin-bottom: 16px; }
     a { display: block; padding: 14px 18px; margin-bottom: 12px; background: #ffffff; border: 1px solid #d9e0da; border-radius: 10px; color: #1f6f54; font-weight: 600; text-decoration: none; }
+    p { color: #5b6a61; font-size: 0.95rem; }
   </style>
 </head>
 <body>
   <h1>Biology Review Sheets</h1>
-  <a href="biology_chapter_11.html">Chapter 11: Cell Division &amp; Mitosis/Meiosis</a>
+  <div id="links"><p>Loading review sheets...</p></div>
+
+  <script>
+    fetch('https://api.github.com/repos/amazingtalkerken-afk/erica/contents')
+      .then(r => r.json())
+      .then(files => {
+        const box = document.getElementById('links');
+        const pages = files
+          .filter(f => f.name.endsWith('.html') && f.name !== 'index.html')
+          .sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
+
+        box.innerHTML = pages.length
+          ? pages.map(f => {
+              const label = f.name
+                .replace(/\.html$/i, '')
+                .replace(/[_-]+/g, ' ')
+                .replace(/\b\w/g, c => c.toUpperCase());
+              return `<a href="${f.name}">${label}</a>`;
+            }).join('')
+          : '<p>No review sheets uploaded yet.</p>';
+      })
+      .catch(() => {
+        document.getElementById('links').innerHTML = '<p>Could not load list. Please refresh.</p>';
+      });
+  </script>
 </body>
 </html>
