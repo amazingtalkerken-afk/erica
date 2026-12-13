@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World War I Study Guide: Causes, Empires & The Great War</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #1f2421;
+      --muted: #5a625e;
+      --primary: #2b3a4a;
+      --primary-light: #e8eef5;
+      --accent: #8b2635;
+      --accent-light: #faebed;
+      --gold: #b8860b;
+      --gold-light: #fdf8e8;
+      --green: #1e6b43;
+      --green-light: #e8f5ee;
+      --border: #dcd7cc;
+      --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding-bottom: 60px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1f2c38 0%, #34495e 100%);
+      color: #ffffff;
+      padding: 36px 20px 28px;
+      text-align: center;
+      border-bottom: 5px solid var(--accent);
+    }
+
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.35rem);
+      margin-bottom: 8px;
+      letter-spacing: -0.3px;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: 0 auto 14px;
+      color: #d9e2ec;
+      font-size: 0.98rem;
+    }
+
+    .source-link {
+      display: inline-block;
+      color: #ffd166;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border-bottom: 1px dashed #ffd166;
+      padding-bottom: 2px;
+    }
+
+    .source-link:hover {
+      color: #ffffff;
+      border-bottom-color: #ffffff;
+    }
+
+    /* Sticky Nav */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 960px;
+      margin: 28px auto 0;
+      padding: 0 18px;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.45rem;
+      color: var(--primary);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .section-tag {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.75rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Cards & Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      color: var(--accent);
+      font-size: 1.12rem;
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin-bottom: 7px;
+    }
+
+    .callout {
+      background: var(--gold-light);
+      border-left: 4px solid var(--gold);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-top: 16px;
+      font-size: 0.95rem;
+    }
+
+    .callout strong {
+      color: #7c5800;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-top: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:nth-child(even) {
+      background-color: #faf9f6;
+    }
+
+    /* Vocabulary Cards */
+    .vocab-hint {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 12px;
+    }
+
+    .vocab-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      transition: transform 0.15s ease, border-color 0.2s ease;
+      user-select: none;
+    }
+
+    .vocab-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .vocab-word {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .vocab-word span {
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .vocab-def {
+      display: none;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.88rem;
+      color: #333;
+    }
+
+    .vocab-card.open {
+      background: var(--primary-light);
+      border-color: var(--primary);
+    }
+
+    .vocab-card.open .vocab-def {
+      display: block;
+    }
+
+    /* Discussion / Think Questions */
+    .think-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .think-source {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      letter-spacing: 0.4px;
+      margin-bottom: 4px;
+    }
+
+    .think-q {
+      font-weight: 700;
+      font-size: 1.03rem;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .toggle-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 7px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .toggle-btn:hover {
+      background: #1b2631;
+    }
+
+    .sample-answer {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 15px;
+      background: var(--green-light);
+      border-radius: 8px;
+      color: #164a2e;
+      font-size: 0.93rem;
+    }
+
+    .sample-answer.visible {
+      display: block;
+    }
+
+    /* Quiz Section */
+    .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: var(--card);
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .score-pill {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .reset-btn {
+      background: var(--accent-light);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+
+    .reset-btn:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .q-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .q-title {
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    .q-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: #eee9de;
+      color: #554f44;
+      padding: 2px 8px;
+      border-radius: 5px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .opt-btn {
+      text-align: left;
+      background: #f9f8f5;
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      color: var(--ink);
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      background: var(--primary-light);
+      border-color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--green-light);
+      border-color: var(--green);
+      color: #134e2f;
+      font-weight: 600;
+    }
+
+    .opt-btn.wrong {
+      background: var(--accent-light);
+      border-color: var(--accent);
+      color: #7a1c29;
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .feedback {
+      display: none;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      padding: 10px 12px;
+      border-radius: 7px;
+      background: #f1f4f8;
+      color: #2c3e50;
+    }
+
+    .feedback.show {
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge-row">
+      <span class="badge">Textbook Intro + Chapters 1 & 2</span>
+      <span class="badge">History.com Reference</span>
+    </div>
+    <h1>World War I Study Guide</h1>
+    <p>A complete review of European empires, industrial rivalry, alliances, and the global conflict of 1914–1918.</p>
+    <a class="source-link" href="https://www.history.com/articles/world-war-i-history" target="_blank" rel="noopener noreferrer">
+      Reference Article: History.com — World War I History ↗
+    </a>
+  </header>
+
+  <nav>
+    <a href="#intro-ch1">1. Intro &amp; Ch. 1: Empires</a>
+    <a href="#ch2">2. Ch. 2: Preparing for War</a>
+    <a href="#history-com">3. History.com War Timeline</a>
+    <a href="#vocab">4. Key Vocabulary</a>
+    <a href="#think">5. Discussion Questions</a>
+    <a href="#quiz">6. Practice Quiz (15 Qs)</a>
+  </nav>
+
+  <main class="container">
+
+    <!-- SECTION 1: INTRO & CHAPTER 1 -->
+    <section id="intro-ch1">
+      <h2 class="section-title"><span class="section-tag">Textbook</span> Introduction &amp; Chapter 1: A Changing Europe</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Introduction: The War to End All Wars (1914–1918)</h3>
+          <ul>
+            <li>Also called <strong>"The Great War"</strong>; over <strong>65 million men</strong> from <strong>30 countries</strong> took part.</li>
+            <li>Nearly <strong>8 million soldiers</strong> and <strong>4 million civilians</strong> died during four years of fighting.</li>
+            <li><strong>New Warfare:</strong> First war to use airplanes and tanks, alongside long-range artillery, flamethrowers, barbed wire, machine guns, and poisonous gas. Cavalry (horseback soldiers) became ineffective.</li>
+            <li><strong>Trench Warfare:</strong> Replaced open field battles; opposing trenches were separated by dangerous <strong>no-man's land</strong>.</li>
+            <li><strong>Sir Edward Grey's Quote:</strong> <em>"The lamps are going out all over Europe; we shall not see them lit again in our lifetime."</em></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>The British Empire &amp; Royal Family Ties</h3>
+          <ul>
+            <li><strong>Global Reach:</strong> World's largest empire across North America, Asia, Africa, and Australia.</li>
+            <li><strong>Colonial Goods:</strong> Wheat (Canada), textiles (India), gold (South Africa), rubber (Malaysia), and sheep (Australia)—all protected by the <strong>Royal Navy</strong>.</li>
+            <li><strong>1898 Fashoda Crisis:</strong> Britain and France clashed over African trade routes in Sudan; outnumbered French troops retreated on the White Nile.</li>
+            <li><strong>Boer War (1899):</strong> Dutch settlers (Boers) in South Africa fought a bitter war against Britain, pushing Britain to seek <strong>allies</strong>.</li>
+            <li><strong>Royal Cousins:</strong> King George V (Britain), Czar Nicholas II (Russia), and Kaiser Wilhelm II (Germany) were all grandsons of Queen Victoria.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>The French Republic &amp; The German Empire</h3>
+          <ul>
+            <li><strong>Franco-Prussian War (1870–1871):</strong> France (a <strong>republic</strong> without a king) feared a Prussian prince taking the Spanish throne and declared war. Paris was surrounded and starved; France surrendered and lost <strong>Alsace-Lorraine</strong>.</li>
+            <li><strong><em>Esprit de revanche</em>:</strong> France's lasting desire for revenge against Germany.</li>
+            <li><strong>German Unification (1871):</strong> Small German states united under Kaiser Wilhelm I; the <strong>Krupp factory</strong> produced top-grade steel, artillery, and ammunition.</li>
+            <li><strong>Kaiser Wilhelm II:</strong> Far more ambitious than Wilhelm I; expanded colonies in Africa, East Asia, and the Pacific, and challenged Britain's navy. Abdicated and fled to the Netherlands after WWI.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Russia, Austria-Hungary &amp; The Ottoman Empire</h3>
+          <ul>
+            <li><strong>Russian Empire:</strong> Ruled by Czar Nicholas II (from 1894). Czar Alexander II had freed 23 million <strong>serfs</strong> in 1861; factory hardships and defeat by Japan in the <strong>1904–1905 Russo-Japanese War</strong> exposed Russian weakness.</li>
+            <li><strong>Austro-Hungarian Empire:</strong> Dual monarchy formed in 1867 under Emperor Franz Joseph I (later Kaiser Karl in 1916). Three separate armies spoke different languages, causing coordination problems.</li>
+            <li><strong>The Ottoman Empire ("Sick Man of Europe"):</strong> A ~600-year-old Islamic empire losing Balkan territories to <strong>nationalism</strong>. In 1909, the <strong>Young Turks</strong> (led by Enver Pasha) deposed the sultan to build a modern, secular state and later allied secretly with Germany in August 1914.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CHAPTER 2 -->
+    <section id="ch2">
+      <h2 class="section-title"><span class="section-tag">Textbook</span> Chapter 2: Preparing for War</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Industry &amp; The European Powers</h3>
+          <ul>
+            <li><strong>Industrial Revolution:</strong> Shift from farming economies to factory manufacturing (steel, chemicals, textiles, railways, steamships).</li>
+            <li><strong>Race for Colonies:</strong> Powers needed overseas raw materials (cotton, silk, coal, iron ore) and safe shipping routes.</li>
+            <li><strong>Britain vs. Germany:</strong> Britain industrialized first ("workshop of the world"), but Germany quickly led Europe in <strong>chemicals and steel</strong> (vital for weapons and ammunition), surpassing Britain's output by 1913.</li>
+            <li><strong>Child Labor:</strong> Children worked up to 19 hours a day with one-hour breaks in dangerous factories until Britain passed the <strong>Factory Acts (1878)</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>The Anglo-German Naval Race</h3>
+          <ul>
+            <li><strong>Two-Power Standard:</strong> Britain's rule that the Royal Navy must be larger than the next two navies combined (Germany and Russia).</li>
+            <li><strong>German Ambition:</strong> Kaiser Wilhelm II and Grand Admiral <strong>Alfred von Tirpitz</strong> built a large battle fleet to rival Britain.</li>
+            <li><strong>1906 HMS <em>Dreadnought</em>:</strong> Designed by Admiral Sir John "Jacky" Fisher; armed exclusively with big 12-inch (305-mm) guns and powered by steam turbines, making all earlier battleships obsolete.</li>
+            <li><strong>1914 Totals:</strong> Britain had <strong>29 dreadnoughts</strong> (+9 battle cruisers); Germany had <strong>17 dreadnoughts</strong> (+7 battle cruisers).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Central Powers (Triple Alliance)</th>
+              <th>Allied Powers (Triple Entente)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Key Architects &amp; Treaties</strong></td>
+              <td>
+                • <strong>Otto von Bismarck</strong> ("Iron Chancellor") sought a balance of power and feared a two-front war.<br>
+                • <strong>1879 Dual Alliance:</strong> Germany + Austria-Hungary.<br>
+                • <strong>1882 Triple Alliance:</strong> Italy joined after a North African colonial dispute with France.
+              </td>
+              <td>
+                • <strong>1894 Dual Alliance:</strong> France + Russia (to force Germany to split its army).<br>
+                • <strong>1904 Entente Cordiale:</strong> Britain + France ("friendly understanding").<br>
+                • <strong>1907 Anglo-Russian Entente:</strong> Ended "The Great Game" in Asia, forming the Triple Entente.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Members at War's Outbreak (1914)</strong></td>
+              <td>German Empire, Austro-Hungarian Empire, Ottoman Empire (joined Aug 1914), and Bulgaria. <em>(Italy stayed neutral in 1914 and joined the Allies in 1915.)</em></td>
+              <td>Britain, France, Russian Empire, plus Belgium, Japan, Serbia, Greece, Montenegro, and Romania (with Italy &amp; the U.S. joining later).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 3: HISTORY.COM TIMELINE & OVERVIEW -->
+    <section id="history-com">
+      <h2 class="section-title"><span class="section-tag">History.com</span> Outbreak, Major Fronts &amp; End of WWI</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. The Spark &amp; Entangled Alliances (1914)</h3>
+          <ul>
+            <li><strong>June 28, 1914 (Sarajevo):</strong> Austro-Hungarian Archduke <strong>Franz Ferdinand</strong> and his wife Sophie were assassinated by 19-year-old Serbian nationalist <strong>Gavrilo Princip</strong> (Black Hand).</li>
+            <li><strong>Chain Reaction:</strong> Austria-Hungary declared war on Serbia (July 28). Russia mobilized to protect Serbia; Germany declared war on Russia and France and invaded neutral Belgium, prompting Britain to declare war on Germany (August 4).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>2. Western &amp; Eastern Front Stalemate (1914–1916)</h3>
+          <ul>
+            <li><strong>First Battle of the Marne (Sept 1914):</strong> Allied forces halted Germany's advance toward Paris, ruining Germany's quick-victory plan and locking the Western Front into trench warfare.</li>
+            <li><strong>Battles of Verdun &amp; the Somme (1916):</strong> Massive attrition battles costing over a million casualties with minimal territorial gain.</li>
+            <li><strong>Gallipoli Campaign (1915):</strong> Allied attempt to knock the Ottoman Empire out of the war and open a sea route to Russia ended in heavy Allied losses.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>3. Turning Points of 1917</h3>
+          <ul>
+            <li><strong>Russian Revolution &amp; Exit:</strong> Severe war losses and food shortages toppled Czar Nicholas II in 1917; the Bolsheviks signed the <strong>Treaty of Brest-Litovsk</strong> (March 1918) to exit the war.</li>
+            <li><strong>U.S. Entry (April 1917):</strong> Driven by Germany's unrestricted submarine (U-boat) warfare—including the 1915 sinking of the passenger liner <strong><em>Lusitania</em></strong>—and the intercepted <strong>Zimmermann Telegram</strong> urging Mexico to attack the U.S.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>4. Armistice &amp; Treaty of Versailles (1918–1919)</h3>
+          <ul>
+            <li><strong>1918 Offensives:</strong> Reinforced by fresh American Expeditionary Forces (AEF), the Allies defeated Germany's final spring push and launched the Hundred Days / Meuse-Argonne Offensive.</li>
+            <li><strong>Armistice (Nov 11, 1918):</strong> Fighting ended on the 11th hour of the 11th day of the 11th month.</li>
+            <li><strong>Treaty of Versailles (1919):</strong> Imposed harsh territorial losses, military limits, and war reparations on Germany, sowing resentment that contributed to World War II.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Memory Tip — The 4 M.A.I.N. Causes of WWI:</strong>
+        <strong>M</strong>ilitarism (naval race &amp; Krupp arms), <strong>A</strong>lliances (Triple Alliance vs. Triple Entente), <strong>I</strong>mperialism (colonial rivalries in Africa &amp; Asia), and <strong>N</strong>ationalism (Balkan independence movements &amp; assassination of Franz Ferdinand).
+      </div>
+    </section>
+
+    <!-- SECTION 4: VOCABULARY -->
+    <section id="vocab">
+      <h2 class="section-title"><span class="section-tag">Interactive</span> Key Textbook Vocabulary</h2>
+      <p class="vocab-hint">Click any term card below to reveal its definition from the textbook.</p>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </section>
+
+    <!-- SECTION 5: DISCUSSION / WHAT DO YOU THINK -->
+    <section id="think">
+      <h2 class="section-title"><span class="section-tag">Critical Thinking</span> "What Do You Think?" &amp; Synthesis Questions</h2>
+
+      <div class="think-card">
+        <div class="think-source">Textbook Page 8 — What Do You Think?</div>
+        <div class="think-q">1. Why was a strong navy important to the British Empire?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> Britain was an island nation whose massive global empire stretched across North America, Asia, Africa, and Australia. It depended on the Royal Navy to protect merchant ships and sea trade routes carrying vital raw materials and food (such as wheat from Canada, textiles from India, gold from South Africa, rubber from Malaysia, and sheep from Australia) back to British factories and citizens.
+        </div>
+      </div>
+
+      <div class="think-card">
+        <div class="think-source">Textbook Page 14 — What Do You Think?</div>
+        <div class="think-q">2. What events led European nations to think that the Russian Empire was weakening?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> First, Russia suffered a humiliating military defeat by Japan in the 1904–1905 Russo-Japanese War—the first time an Asian nation defeated a European power. Second, Russia faced severe internal unrest: freed serfs who moved to cities faced dangerous factory jobs, low wages, and poor living conditions, leading the Russian people to revolt against the czar.
+        </div>
+      </div>
+
+      <div class="think-card">
+        <div class="think-source">Textbook Page 24 — What Do You Think?</div>
+        <div class="think-q">3. Why were the dreadnought ships so important to the naval race?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> Introduced by Britain in 1906, HMS <em>Dreadnought</em> was powered by steam turbines and armed entirely with massive 12-inch guns, making it faster and more powerful than any warship afloat. Because it instantly made all older battleships outdated, Britain and Germany effectively started from scratch in a race to build as many dreadnoughts as possible before war broke out.
+        </div>
+      </div>
+
+      <div class="think-card">
+        <div class="think-source">Textbook + History.com Synthesis</div>
+        <div class="think-q">4. How did Otto von Bismarck's fear of a "two-front war" come true in 1914?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> Bismarck tried to keep France isolated so Germany would never have to fight France in the west and Russia in the east at the same time. After Kaiser Wilhelm II dismissed Bismarck in 1890 and pursued aggressive naval and colonial policies, France and Russia signed the 1894 Dual Alliance (later joined by Britain in the 1907 Triple Entente). When war broke out in August 1914, Germany was forced to split its army between the Western Front (France/Britain) and the Eastern Front (Russia).
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: MULTIPLE CHOICE QUIZ -->
+    <section id="quiz">
+      <h2 class="section-title"><span class="section-tag">Self-Check</span> Practice Quiz</h2>
+      <div class="quiz-header">
+        <div>
+          <strong>Test Your Knowledge:</strong> Covers Textbook Intro, Chapters 1–2 &amp; History.com Overview
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <span class="score-pill" id="scoreDisplay">Score: 0 / 15</span>
+          <button class="reset-btn" onclick="resetQuiz()">Reset Quiz</button>
+        </div>
+      </div>
+      <div id="quizContainer"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    World War I Study Guide • Based on Textbook Chapters 1–2 &amp; History.com
+  </footer>
+
+  <script>
+    const vocabData = [
+      { word: "Artillery", def: "Large-caliber mounted guns used in warfare to fire heavy shells over long distances." },
+      { word: "No-man's land", def: "The dangerous, unoccupied strip of ground between opposing lines of enemy trenches." },
+      { word: "Colonies", def: "Territories around the globe controlled and ruled by a distant European power for land and raw materials." },
+      { word: "Blocs", def: "Groups of countries united by alliances and shared political or military interests (e.g., Allied Powers vs. Central Powers)." },
+      { word: "Balkans", def: "A strategic region in southeastern Europe where Austria-Hungary and Russia competed as Ottoman control weakened." },
+      { word: "Monarchs", def: "Hereditary rulers such as kings, queens, emperors, czars, or kaisers." },
+      { word: "Republic", def: "A government without a king or monarch, such as France after 1870." },
+      { word: "Abdicated", def: "Formally gave up the throne; Kaiser Wilhelm II abdicated at the end of WWI and fled to the Netherlands." },
+      { word: "Czar / Serfs", def: "Czar: Emperor of Russia (e.g., Nicholas II). Serfs: Poor farm laborers legally tied to a landowner's estate until freed in 1861." },
+      { word: "Sultan & Secular", def: "Sultan: Ruler of the Ottoman Empire. Secular: Not connected with religious or spiritual matters (goal of the Young Turks)." },
+      { word: "Industrial Revolution", def: "The 19th-century shift from an economy based mostly on farming to one based on factory manufacturing." },
+      { word: "Factory Acts (1878)", def: "British laws passed to limit working hours and improve dangerous conditions for child workers." },
+      { word: "Statesman", def: "A skilled, respected political leader, such as Prussia's Otto von Bismarck." },
+      { word: "Fronts", def: "The active geographic lines or zones where opposing armies face each other in battle (Western Front & Eastern Front)." },
+      { word: "Entente", def: "A 'friendly understanding' between nations (such as the 1904 Entente Cordiale) promising support, though less rigid than a formal military alliance." },
+      { word: "Two-Power Standard", def: "Britain's naval policy requiring its Royal Navy to be larger than the next two largest navies combined." },
+      { word: "Battery", def: "A grouped set of heavy guns or artillery aboard a warship or on land." }
+    ];
+
+    const quizData = [
+      {
+        source: "Textbook Intro",
+        q: "1. Approximately how many soldiers and civilians died during World War I (1914–1918)?",
+        options: [
+          "Almost 8 million soldiers and 4 million civilians",
+          "2 million soldiers and 1 million civilians",
+          "20 million soldiers and 15 million civilians",
+          "65 million soldiers and 30 million civilians"
+        ],
+        answer: 0,
+        explanation: "Over 65 million men from 30 countries fought in WWI, resulting in nearly 8 million military deaths and 4 million civilian deaths."
+      },
+      {
+        source: "Textbook Intro",
+        q: "2. Which traditional military force became virtually useless against machine guns, artillery, and barbed wire in WWI?",
+        options: [
+          "Submarines",
+          "Cavalry (soldiers on horseback)",
+          "Infantry",
+          "Naval dreadnoughts"
+        ],
+        answer: 1,
+        explanation: "Before 1914, cavalry troops were feared, but modern WWI weapons made horseback charges virtually useless."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "3. Which 1898 event in Sudan nearly sparked a war between Britain and France over African trade routes?",
+        options: [
+          "The Boer War",
+          "The Fashoda Crisis",
+          "The Moroccan Crisis",
+          "The Battle of the Marne"
+        ],
+        answer: 1,
+        explanation: "British gunboats met a small French force near Fashoda on the White Nile River in 1898; outnumbered, the French retreated."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "4. Which three monarchs who attended King Edward VII's funeral in 1910 were all grandsons of Queen Victoria?",
+        options: [
+          "Franz Joseph I, Napoleon III, and King George V",
+          "King George V, Czar Nicholas II, and Kaiser Wilhelm II",
+          "Otto von Bismarck, Kaiser Wilhelm I, and Czar Alexander II",
+          "Sultan Mehmed V, Kaiser Karl, and King George V"
+        ],
+        answer: 1,
+        explanation: "Britain's King George V, Russia's Czar Nicholas II, and Germany's Kaiser Wilhelm II were all cousins and grandsons of Queen Victoria."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "5. What border province was France forced to surrender to Germany after losing the Franco-Prussian War in 1871?",
+        options: [
+          "Normandy",
+          "Bosnia-Herzegovina",
+          "Alsace-Lorraine",
+          "Flanders"
+        ],
+        answer: 2,
+        explanation: "Losing Alsace-Lorraine fueled France's 'esprit de revanche' (desire for revenge) up to the outbreak of World War I."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "6. Which event in 1904–1905 marked the first time an Asian nation defeated a European power in modern warfare?",
+        options: [
+          "The Boxer Rebellion",
+          "The Russo-Japanese War",
+          "The Gallipoli Campaign",
+          "The Balkan Wars"
+        ],
+        answer: 1,
+        explanation: "Japan defeated Russia in their war over Northeast China and Korea, revealing the Russian Empire's military and internal weakness."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "7. Why was the Austro-Hungarian military often difficult to coordinate?",
+        options: [
+          "It had no railway connections between cities",
+          "It had three separate armies whose soldiers spoke different languages",
+          "It was completely controlled by the Ottoman Sultan",
+          "It lacked any artillery or rifles"
+        ],
+        answer: 1,
+        explanation: "The Austro-Hungarian Empire maintained an Austrian army, a Hungarian army, and an Imperial Army speaking many languages."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "8. Why was the Ottoman Empire frequently called 'the sick man of Europe' by the 20th century?",
+        options: [
+          "A plague wiped out its capital city",
+          "Its power was declining and spreading nationalism caused Balkan states to seek independence",
+          "It had no access to the Mediterranean Sea",
+          "It refused to trade with Britain or France"
+        ],
+        answer: 1,
+        explanation: "Once stretching to Vienna (1529), the Ottoman Empire steadily lost territory in the Balkans as nationalism grew."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "9. By 1913, German manufacturing led Europe in which two materials essential for making weapons and ammunition?",
+        options: [
+          "Rubber and gold",
+          "Chemicals and steel",
+          "Cotton and wool",
+          "Copper and timber"
+        ],
+        answer: 1,
+        explanation: "Germany surpassed Britain in industrial output by 1913 and led Europe in producing steel and chemicals for weapons."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "10. Why did Italy join Germany and Austria-Hungary to form the Triple Alliance in 1882?",
+        options: [
+          "Italy wanted to invade Britain",
+          "Italy was involved in a colonial dispute with France in North Africa",
+          "Russia had attacked Rome",
+          "Bismarck promised Italy control of India"
+        ],
+        answer: 1,
+        explanation: "Italy joined the Triple Alliance seeking support during its colonial argument with France over Tunisia in North Africa."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "11. What was 'The Great Game' mentioned in Chapter 2?",
+        options: [
+          "The Olympic Games held in London in 1908",
+          "A nearly 100-year rivalry between Britain and Russia over territory in Asia",
+          "A naval war game played by Kaiser Wilhelm II",
+          "The race to build the Berlin-Baghdad railway"
+        ],
+        answer: 1,
+        explanation: "Britain and Russia competed across Afghanistan, China, Mongolia, and Tibet until setting aside their rivalry in the 1907 Anglo-Russian Entente."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "12. What made Britain's 1906 battleship HMS Dreadnought revolutionary?",
+        options: [
+          "It was the first submarine capable of crossing the Atlantic",
+          "It was powered by steam turbines and armed exclusively with large 12-inch guns",
+          "It was built entirely of wood to evade mines",
+          "It carried 50 fighter airplanes"
+        ],
+        answer: 1,
+        explanation: "Introduced by Admiral Sir John 'Jacky' Fisher, HMS Dreadnought outgunned and outran every existing battleship, sparking a dreadnought race."
+      },
+      {
+        source: "History.com",
+        q: "13. Which immediate event on June 28, 1914 triggered the outbreak of World War I?",
+        options: [
+          "Germany's sinking of the RMS Lusitania",
+          "The assassination of Archduke Franz Ferdinand and his wife Sophie in Sarajevo",
+          "Russia's invasion of East Prussia",
+          "The signing of the Treaty of Brest-Litovsk"
+        ],
+        answer: 1,
+        explanation: "Serbian nationalist Gavrilo Princip assassinated Archduke Franz Ferdinand in Sarajevo, setting off the July Crisis and entangled alliances."
+      },
+      {
+        source: "History.com",
+        q: "14. Which two factors were decisive in bringing the United States into World War I in April 1917?",
+        options: [
+          "The Franco-Prussian War and the Boer War",
+          "German unrestricted submarine warfare and the Zimmermann Telegram",
+          "The fall of Paris and the Gallipoli landing",
+          "The 1878 Factory Acts and the Fashoda Crisis"
+        ],
+        answer: 1,
+        explanation: "Germany resumed unrestricted U-boat attacks on merchant ships and sent the Zimmermann Telegram proposing a German-Mexican alliance against the U.S."
+      },
+      {
+        source: "History.com",
+        q: "15. When did the fighting in World War I officially stop with the signing of the Armistice?",
+        options: [
+          "June 28, 1914",
+          "July 4, 1917",
+          "November 11, 1918",
+          "June 28, 1919"
+        ],
+        answer: 2,
+        explanation: "The Armistice took effect at 11:00 a.m. on November 11, 1918, followed by the Treaty of Versailles in June 1919."
+      }
+    ];
+
+    // Render Vocab Cards
+    const vocabGrid = document.getElementById("vocabGrid");
+    vocabData.forEach(item => {
+      const card = document.createElement("div");
+      card.className = "vocab-card";
+      card.innerHTML = `
+        <div class="vocab-word">${item.word} <span>Tap</span></div>
+        <div class="vocab-def">${item.def}</div>
+      `;
+      card.addEventListener("click", () => card.classList.toggle("open"));
+      vocabGrid.appendChild(card);
+    });
+
+    // Toggle Sample Answer
+    function toggleAnswer(btn) {
+      const ans = btn.nextElementSibling;
+      ans.classList.toggle("visible");
+      btn.textContent = ans.classList.contains("visible") ? "Hide Sample Answer" : "Show Sample Answer";
+    }
+
+    // Render Quiz
+    let score = 0;
+    const quizContainer = document.getElementById("quizContainer");
+    const scoreDisplay = document.getElementById("scoreDisplay");
+
+    function renderQuiz() {
+      score = 0;
+      scoreDisplay.textContent = `Score: 0 / ${quizData.length}`;
+      quizContainer.innerHTML = "";
+
+      quizData.forEach((item, qIdx) => {
+        const box = document.createElement("div");
+        box.className = "q-box";
+
+        const title = document.createElement("div");
+        title.className = "q-title";
+        title.innerHTML = `<span class="q-tag">${item.source}</span> ${item.q}`;
+        box.appendChild(title);
+
+        const optsWrap = document.createElement("div");
+        optsWrap.className = "options";
+
+        const feedback = document.createElement("div");
+        feedback.className = "feedback";
+        feedback.textContent = item.explanation;
+
+        item.options.forEach((optText, optIdx) => {
+          const btn = document.createElement("button");
+          btn.className = "opt-btn";
+          btn.textContent = optText;
+
+          btn.addEventListener("click", () => {
+            const allBtns = optsWrap.querySelectorAll(".opt-btn");
+            allBtns.forEach(b => b.disabled = true);
+
+            if (optIdx === item.answer) {
+              btn.classList.add("correct");
+              score++;
+              scoreDisplay.textContent = `Score: ${score} / ${quizData.length}`;
+            } else {
+              btn.classList.add("wrong");
+              allBtns[item.answer].classList.add("correct");
+            }
+            feedback.classList.add("show");
+          });
+
+          optsWrap.appendChild(btn);
+        });
+
+        box.appendChild(optsWrap);
+        box.appendChild(feedback);
+        quizContainer.appendChild(box);
+      });
+    }
+
+    function resetQuiz() {
+      renderQuiz();
+      document.getElementById("quiz").scrollIntoView({ behavior: "smooth" });
+    }
+
+    renderQuiz();
+  </script>
+</body>
+</html>
