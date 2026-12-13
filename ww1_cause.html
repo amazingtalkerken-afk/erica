@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World War I Study Guide: Empires, Tensions & The True Causes of 1914</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #1f2421;
+      --muted: #5a625e;
+      --primary: #2b3a4a;
+      --primary-light: #e8eef5;
+      --accent: #8b2635;
+      --accent-light: #faebed;
+      --gold: #b8860b;
+      --gold-light: #fdf8e8;
+      --green: #1e6b43;
+      --green-light: #e8f5ee;
+      --border: #dcd7cc;
+      --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding-bottom: 60px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1b2631 0%, #2c3e50 100%);
+      color: #ffffff;
+      padding: 36px 20px 28px;
+      text-align: center;
+      border-bottom: 5px solid var(--accent);
+    }
+
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.35rem);
+      margin-bottom: 8px;
+      letter-spacing: -0.3px;
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 0 auto 14px;
+      color: #d9e2ec;
+      font-size: 0.98rem;
+    }
+
+    .source-link {
+      display: inline-block;
+      color: #ffd166;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border-bottom: 1px dashed #ffd166;
+      padding-bottom: 2px;
+    }
+
+    .source-link:hover {
+      color: #ffffff;
+      border-bottom-color: #ffffff;
+    }
+
+    /* Sticky Nav */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 980px;
+      margin: 28px auto 0;
+      padding: 0 18px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 1.42rem;
+      color: var(--primary);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .section-tag {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.74rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .section-tag.blue {
+      background: var(--primary);
+    }
+
+    /* Cards & Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      color: var(--accent);
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin-bottom: 7px;
+    }
+
+    .callout {
+      background: var(--gold-light);
+      border-left: 4px solid var(--gold);
+      padding: 15px 18px;
+      border-radius: 8px;
+      margin-top: 16px;
+      font-size: 0.95rem;
+    }
+
+    .callout strong {
+      color: #7c5800;
+    }
+
+    .callout.alert {
+      background: var(--accent-light);
+      border-left-color: var(--accent);
+    }
+
+    .callout.alert strong {
+      color: var(--accent);
+    }
+
+    /* Timeline Chain */
+    .chain-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .chain-step {
+      display: flex;
+      gap: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+      align-items: flex-start;
+    }
+
+    .chain-date {
+      min-width: 118px;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 5px 10px;
+      border-radius: 6px;
+      text-align: center;
+      margin-top: 2px;
+    }
+
+    .chain-date.spark {
+      background: var(--accent);
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-top: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      padding: 13px 15px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:nth-child(even) {
+      background-color: #faf9f6;
+    }
+
+    /* Vocabulary Cards */
+    .vocab-hint {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 12px;
+    }
+
+    .vocab-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      transition: transform 0.15s ease, border-color 0.2s ease;
+      user-select: none;
+    }
+
+    .vocab-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .vocab-word {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.98rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .vocab-word span {
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .vocab-def {
+      display: none;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.88rem;
+      color: #333;
+    }
+
+    .vocab-card.open {
+      background: var(--primary-light);
+      border-color: var(--primary);
+    }
+
+    .vocab-card.open .vocab-def {
+      display: block;
+    }
+
+    /* Discussion / Think Questions */
+    .think-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .think-source {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      letter-spacing: 0.4px;
+      margin-bottom: 4px;
+    }
+
+    .think-q {
+      font-weight: 700;
+      font-size: 1.03rem;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .toggle-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 7px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .toggle-btn:hover {
+      background: #1b2631;
+    }
+
+    .sample-answer {
+      display: none;
+      margin-top: 12px;
+      padding: 13px 16px;
+      background: var(--green-light);
+      border-radius: 8px;
+      color: #164a2e;
+      font-size: 0.93rem;
+    }
+
+    .sample-answer.visible {
+      display: block;
+    }
+
+    /* Quiz Section */
+    .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: var(--card);
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .score-pill {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .reset-btn {
+      background: var(--accent-light);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+
+    .reset-btn:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .q-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .q-title {
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    .q-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: #eee9de;
+      color: #554f44;
+      padding: 2px 8px;
+      border-radius: 5px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .opt-btn {
+      text-align: left;
+      background: #f9f8f5;
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      color: var(--ink);
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      background: var(--primary-light);
+      border-color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--green-light);
+      border-color: var(--green);
+      color: #134e2f;
+      font-weight: 600;
+    }
+
+    .opt-btn.wrong {
+      background: var(--accent-light);
+      border-color: var(--accent);
+      color: #7a1c29;
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .feedback {
+      display: none;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      padding: 10px 12px;
+      border-radius: 7px;
+      background: #f1f4f8;
+      color: #2c3e50;
+    }
+
+    .feedback.show {
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge-row">
+      <span class="badge">Textbook Intro + Chapters 1 &amp; 2</span>
+      <span class="badge">History.com &amp; Historical Context</span>
+    </div>
+    <h1>World War I Study Guide: Empires, Tensions &amp; Why the War Really Started</h1>
+    <p>An in-depth guide to Europe before 1914: why empires expanded, how rivalries built a "powder keg," and why the assassination of Archduke Franz Ferdinand was only the excuse—not the true cause—of the Great War.</p>
+    <a class="source-link" href="https://www.history.com/articles/world-war-i-history" target="_blank" rel="noopener noreferrer">
+      Reference Article: History.com — World War I History ↗
+    </a>
+  </header>
+
+  <nav>
+    <a href="#situation">1. Europe in 1914</a>
+    <a href="#imperialism">2. Why Empires Expanded</a>
+    <a href="#tensions">3. Rivalries &amp; Alliances</a>
+    <a href="#true-cause">4. Excuse vs. True Cause</a>
+    <a href="#war-overview">5. The War (1914–1918)</a>
+    <a href="#vocab">6. Vocabulary</a>
+    <a href="#think">7. Analysis Questions</a>
+    <a href="#quiz">8. Practice Quiz (20 Qs)</a>
+  </nav>
+
+  <main class="container">
+
+    <!-- SECTION 1: THE SITUATION IN EUROPE BEFORE 1914 -->
+    <section id="situation">
+      <h2 class="section-title"><span class="section-tag blue">Historical Context</span> 1. The Situation in Europe Before 1914</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>A Continent Transformed by Industry &amp; Speed</h3>
+          <ul>
+            <li><strong>The Second Industrial Revolution:</strong> In the late 1800s, inventions like the <strong>telegraph</strong>, modern <strong>railways</strong>, and <strong>steamships</strong> linked Europe closer than ever before—yet also allowed nations to mobilize millions of soldiers in days instead of months.</li>
+            <li><strong>Shift in Economic Power:</strong> Britain had been the first to industrialize ("the workshop of the world"), but newly unified <strong>Germany</strong> surged ahead. By 1913, Germany produced more steel and chemicals (essential for weapons and explosives) than Britain.</li>
+            <li><strong>Social Pressure at Home:</strong> Millions left farms for crowded, low-wage factory cities (where even children worked up to 19 hours a day until Britain's 1878 Factory Acts). Some ruling elites viewed foreign glory and nationalism as a way to distract citizens from strikes and revolutionary unrest.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Old Dynasties vs. Rising Nationalism</h3>
+          <ul>
+            <li><strong>The "Illusion of a Short War":</strong> Europe had not fought a major continent-wide war since Napoleon's defeat in 1815. Military strategists assumed new technology meant any war would be fast, decisive, and "over by Christmas."</li>
+            <li><strong>Royal Cousins on the Throne:</strong> Britain's King George V, Russia's Czar Nicholas II, and Germany's Kaiser Wilhelm II were all grandsons of Queen Victoria, yet family ties could not stop national rivalries.</li>
+            <li><strong>Collapsing Multi-Ethnic Empires:</strong> The <strong>Ottoman Empire</strong> ("the sick man of Europe") and the <strong>Austro-Hungarian Empire</strong> ruled dozens of different ethnic and linguistic groups who increasingly demanded independence—especially in the <strong>Balkans</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: WHY DID THOSE EMPIRES EXPAND? -->
+    <section id="imperialism">
+      <h2 class="section-title"><span class="section-tag">Imperialism</span> 2. Why Did European Empires Expand?</h2>
+      <p style="margin-bottom: 14px;">Between 1870 and 1914 ("The Age of New Imperialism"), Europe's Great Powers scrambled to conquer Africa and Asia. Expanding overseas was not just about drawing bigger maps—it was driven by four powerful motives:</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. Raw Materials &amp; Industrial Survival</h3>
+          <p>Industrial factories needed huge, steady supplies of resources that Europe did not have enough of at home. Britain relied on <strong>wheat from Canada, textiles from India, gold from South Africa, rubber from Malaysia, and wool/sheep from Australia</strong>, alongside coal, iron ore, silk, and cotton from overseas colonies.</p>
+        </div>
+
+        <div class="card">
+          <h3>2. Captive Markets &amp; Trade Routes</h3>
+          <p>As factories produced more goods (clothing, steel, soap, machinery) than domestic workers could afford to buy, empires needed overseas colonies as guaranteed customers—and needed fortified ports and coaling stations to protect global shipping lanes.</p>
+        </div>
+
+        <div class="card">
+          <h3>3. National Prestige &amp; Germany's "Place in the Sun"</h3>
+          <p>Owning colonies became the ultimate status symbol of a "Great Power." Because Germany only united in 1871, it arrived late to the colonial race. Under ambitious <strong>Kaiser Wilhelm II</strong>, Germany pursued <em>Weltpolitik</em> ("world policy"), demanding a "place in the sun" in Africa, East Asia, and the Pacific—directly threatening Britain and France.</p>
+        </div>
+
+        <div class="card">
+          <h3>4. Strategic Buffer Zones &amp; Naval Choke Points</h3>
+          <p>Empires expanded defensively to block rivals. Britain protected India and the Suez Canal; Russia pushed toward warm-water ports in Asia and the Balkans; Austria-Hungary annexed Bosnia-Herzegovina in 1908 to stop Serbia from uniting Slavic peoples on its border.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Colonial Flashpoints That Nearly Triggered War Before 1914:</strong>
+        <ul style="margin-top:6px; padding-left:20px;">
+          <li><strong>The Fashoda Crisis (1898):</strong> British gunboats confronted a French expedition on the White Nile in Sudan where their African trade routes crossed; outnumbered France backed down, leaving deep bitterness before they later reconciled.</li>
+          <li><strong>The Boer War (1899–1902):</strong> Dutch settlers (Boers) fought a brutal war against British rule in South Africa. Britain won, but the struggle exposed how isolated Britain was—pushing it to seek allies.</li>
+          <li><strong>The "Great Game" in Asia:</strong> For nearly 100 years, Britain and Russia clashed over Afghanistan, Persia, Tibet, and Mongolia until Germany's rise forced them to settle their disputes in 1907.</li>
+          <li><strong>The Moroccan Crises (1905 &amp; 1911):</strong> Kaiser Wilhelm II challenged French control in Morocco twice—even sending a German gunboat in 1911—which backfired by driving Britain and France even closer together.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 3: TENSIONS BETWEEN THE COUNTRIES -->
+    <section id="tensions">
+      <h2 class="section-title"><span class="section-tag">Rivalries</span> 3. Tensions Between the European Powers &amp; The Alliance System</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Country / Empire</th>
+              <th>Core Goals &amp; Fears</th>
+              <th>Main Rivalries &amp; Tensions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>British Empire</strong><br><em>(King George V)</em></td>
+              <td>Protect its vast global empire, sea trade routes, and naval supremacy under the <strong>Two-Power Standard</strong> (Royal Navy bigger than the next two navies combined).</td>
+              <td><strong>vs. Germany:</strong> Alarmed by German industrial output surpassing Britain by 1913 and Admiral Tirpitz's High Seas Fleet. Britain answered with the 1906 <strong>HMS <em>Dreadnought</em></strong> (29 built by 1914 vs. Germany's 17).</td>
+            </tr>
+            <tr>
+              <td><strong>German Empire</strong><br><em>(Kaiser Wilhelm II)</em></td>
+              <td>Become Europe's dominant superpower and build a global empire; terrified of being "encircled" and forced to fight a <strong>two-front war</strong> against France and Russia.</td>
+              <td><strong>vs. France, Britain &amp; Russia:</strong> After dismissing cautious Chancellor <strong>Otto von Bismarck</strong> in 1890, Wilhelm II alienated Britain with his naval buildup and let Bismarck's treaty with Russia expire.</td>
+            </tr>
+            <tr>
+              <td><strong>French Republic</strong></td>
+              <td>Recover lost territory and national pride; escape diplomatic isolation by securing powerful allies against Germany.</td>
+              <td><strong>vs. Germany:</strong> Never forgave the humiliating defeat in the <strong>Franco-Prussian War (1870–1871)</strong> and the loss of <strong>Alsace-Lorraine</strong>, fueling <em>esprit de revanche</em> (desire for revenge).</td>
+            </tr>
+            <tr>
+              <td><strong>Austro-Hungarian Empire</strong><br><em>(Emperor Franz Joseph I)</em></td>
+              <td>Hold together a fragile dual monarchy of over a dozen nationalities; crush Slavic independence movements before they tore the empire apart.</td>
+              <td><strong>vs. Serbia &amp; Russia:</strong> Viewed independent Serbia as a dangerous magnet for Slavic minorities inside Austria-Hungary; annexed Bosnia-Herzegovina in 1908, enraging Serbia and Russia.</td>
+            </tr>
+            <tr>
+              <td><strong>Russian Empire</strong><br><em>(Czar Nicholas II)</em></td>
+              <td>Expand influence in the Balkans ("protector of all Slavs"), secure warm-water access to the Mediterranean, and restore prestige after internal revolts and losing the <strong>1904–1905 Russo-Japanese War</strong>.</td>
+              <td><strong>vs. Austria-Hungary &amp; Ottoman Empire:</strong> Competed directly with Austria-Hungary to fill the power vacuum left by the weakening Ottoman Empire; refused to back down again after being humiliated in 1908.</td>
+            </tr>
+            <tr>
+              <td><strong>Ottoman Empire</strong><br><em>("Sick Man of Europe")</em></td>
+              <td>Survive after losing Greece, Serbia, Romania, and Bulgaria to nationalism; modernize under the <strong>Young Turks</strong> (Enver Pasha) after deposing the sultan in 1909.</td>
+              <td><strong>vs. Russia &amp; Balkan States:</strong> Historical enemy of Russia; signed a secret alliance with Germany in August 1914 hoping a strong German victory would recover lost lands.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="card">
+          <h3>Bloc 1: The Triple Alliance → Central Powers</h3>
+          <ul>
+            <li><strong>1879 Dual Alliance:</strong> Bismarck allied Germany with Austria-Hungary to isolate France.</li>
+            <li><strong>1882 Triple Alliance:</strong> Italy joined Germany and Austria-Hungary after clashing with France over Tunisia in North Africa. <em>(Note: Because the treaty was defensive, Italy stayed neutral in 1914 and joined the Allies in 1915 after being promised Austrian territory.)</em></li>
+            <li><strong>1914 Central Powers:</strong> Germany, Austria-Hungary, the Ottoman Empire (Aug 1914), and Bulgaria (1915).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Bloc 2: The Triple Entente → Allied Powers</h3>
+          <ul>
+            <li><strong>1894 Franco-Russian Alliance:</strong> France and Russia secretly agreed to help each other if attacked, forcing Germany to split its army on two fronts.</li>
+            <li><strong>1904 Entente Cordiale:</strong> Britain and France ended centuries of rivalry with a "friendly understanding."</li>
+            <li><strong>1907 Anglo-Russian Entente:</strong> Britain and Russia ended their Asian rivalry ("The Great Game"), locking Britain, France, and Russia into the <strong>Triple Entente</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: THE EXCUSE VS. THE TRUE CAUSE -->
+    <section id="true-cause">
+      <h2 class="section-title"><span class="section-tag">Deep Focus</span> 4. The Assassination Was the Excuse—What Was the True Cause?</h2>
+
+      <div class="callout alert">
+        <strong>The "Powder Keg" Analogy:</strong> Historians compare pre-1914 Europe to a room stacked with barrels of gunpowder. The assassination of Archduke Franz Ferdinand on June 28, 1914 was <strong>the match (the excuse/trigger)</strong>—but the explosion only happened because the Great Powers had spent decades filling the room with <strong>Militarism, Alliances, Imperialism, and Nationalism (M.A.I.N.)</strong> and were actively looking for a moment to strike before their rivals grew stronger.
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="card">
+          <h3>Why Sarajevo Was Used as an Excuse (Pretext)</h3>
+          <ul>
+            <li><strong>What Happened (June 28, 1914):</strong> Heir to the Austro-Hungarian throne <strong>Archduke Franz Ferdinand</strong> and his wife Sophie visited Sarajevo, the capital of Bosnia (annexed by Austria-Hungary in 1908). A 19-year-old Bosnian Serb nationalist, <strong>Gavrilo Princip</strong> (linked to the Serbian secret society <em>The Black Hand</em>), shot and killed them both.</li>
+            <li><strong>Austria-Hungary's Hidden Goal:</strong> Leaders in Vienna had wanted to crush Serbia for years to stop Slavic nationalism from breaking up their empire. Even without proof that the Serbian government ordered the attack, Austria-Hungary used the murder as a convenient excuse to start a local war.</li>
+            <li><strong>An Ultimatum Designed to Be Rejected (July 23):</strong> Vienna sent Serbia a list of 10 harsh demands—including letting Austrian police operate inside Serbia—giving only 48 hours to reply. Serbia accepted almost every demand except the ones that erased its independence, giving Austria-Hungary the pretext it wanted to declare war.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>The True Underlying Causes Behind the War</h3>
+          <ul>
+            <li><strong>1. Germany's "Now-or-Never" Fear (The Blank Check):</strong> German leaders believed Russia's massive railway and army expansion would make Russia unbeatable by <strong>1917</strong>. On July 5, 1914, Kaiser Wilhelm II gave Austria-Hungary a <strong>"blank check"</strong>—promising unconditional German military backing—willing to risk a European war in 1914 while Germany still held the industrial edge.</li>
+            <li><strong>2. Russia's Credibility Crisis:</strong> Russia had backed down during the 1908 Bosnian Crisis because it was still weak from losing to Japan in 1905. Czar Nicholas II felt that abandoning fellow Slavic Serbia a second time would destroy Russia's Great Power status forever.</li>
+            <li><strong>3. Rigid Military Mobilization Plans (The Schlieffen Plan):</strong> Generals treated mobilization as an irreversible act of war. Germany's <strong>Schlieffen Plan</strong> required knocking out France in 6 weeks (by marching through neutral Belgium) before Russia could finish mobilizing—making it impossible to fight Russia without immediately invading France and bringing in Britain.</li>
+            <li><strong>4. Entangled Alliances &amp; Arms Race Mentality:</strong> Decades of naval races, Krupp arms buildups, and public nationalism convinced leaders that backing down meant permanent decline.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin-top:22px; color:var(--primary); font-size:1.15rem;">The July Crisis Domino Chain: How One Murder Became a World War in 37 Days</h3>
+      <div class="chain-list">
+        <div class="chain-step">
+          <div class="chain-date spark">June 28, 1914</div>
+          <div><strong>The Spark in Sarajevo:</strong> Gavrilo Princip assassinates Archduke Franz Ferdinand and Sophie.</div>
+        </div>
+        <div class="chain-step">
+          <div class="chain-date">July 5–6, 1914</div>
+          <div><strong>Germany's "Blank Check":</strong> Kaiser Wilhelm II promises full German support if Austria-Hungary attacks Serbia, even if Russia intervenes.</div>
+        </div>
+        <div class="chain-step">
+          <div class="chain-date">July 23–28, 1914</div>
+          <div><strong>Ultimatum &amp; Declaration of War:</strong> Austria-Hungary issues an impossible ultimatum to Serbia (July 23) and declares war on Serbia on <strong>July 28</strong>.</div>
+        </div>
+        <div class="chain-step">
+          <div class="chain-date">July 30, 1914</div>
+          <div><strong>Russia Mobilizes:</strong> To protect Serbia and preserve its Balkan influence, Russia orders full military mobilization along both the Austrian and German borders.</div>
+        </div>
+        <div class="chain-step">
+          <div class="chain-date">Aug 1–3, 1914</div>
+          <div><strong>Germany Triggers the Schlieffen Plan:</strong> Germany declares war on Russia (Aug 1) and France (Aug 3), then invades neutral <strong>Belgium</strong> to reach Paris quickly.</div>
+        </div>
+        <div class="chain-step">
+          <div class="chain-date spark">Aug 4, 1914</div>
+          <div><strong>Britain Enters &amp; Colonial Empires Follow:</strong> Germany's violation of Belgian neutrality—plus Britain's fear of German naval dominance across the English Channel—brings Britain (and its global empire: Canada, Australia, India, New Zealand, South Africa) into the war.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: OVERVIEW OF THE WAR (1914-1918) -->
+    <section id="war-overview">
+      <h2 class="section-title"><span class="section-tag blue">History.com &amp; Textbook</span> 5. How the War Unfolded (1914–1918)</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Industrial Slaughter &amp; Trench Stalemate</h3>
+          <ul>
+            <li><strong>Scale of the Conflict:</strong> Over <strong>65 million soldiers</strong> from <strong>30 nations</strong> fought. Textbook figures cite nearly <strong>8 million soldiers</strong> and <strong>4 million civilians</strong> killed (while broader historical estimates including disease and famine reach over 16–20 million total dead).</li>
+            <li><strong>First Battle of the Marne (Sept 1914):</strong> Allied troops stopped Germany's advance just outside Paris, ruining the Schlieffen Plan and locking the Western Front into hundreds of miles of muddy trenches separated by <strong>no-man's land</strong>.</li>
+            <li><strong>New Weapons vs. Old Tactics:</strong> Machine guns, long-range artillery, barbed wire, poison gas, flamethrowers, tanks, submarines (U-boats), and airplanes made traditional <strong>cavalry</strong> (soldiers on horseback) obsolete.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Key Turning Points &amp; End of the War</h3>
+          <ul>
+            <li><strong>Attrition Battles (1916):</strong> Verdun and the Somme each caused roughly 1 million casualties for tiny gains of land.</li>
+            <li><strong>Russia Exits (1917–1918):</strong> Food shortages and massive casualties sparked the 1917 Russian Revolution; Czar Nicholas II abdicated, and the new Bolshevik government signed the <strong>Treaty of Brest-Litovsk</strong> (March 1918) to leave the war.</li>
+            <li><strong>United States Enters (April 1917):</strong> Germany's unrestricted submarine warfare (including the 1915 sinking of the <em>Lusitania</em>) and the intercepted <strong>Zimmermann Telegram</strong> (urging Mexico to attack the U.S.) brought America into the Allied side.</li>
+            <li><strong>Armistice &amp; Versailles (1918–1919):</strong> Fresh U.S. troops helped defeat Germany's 1918 offensives. Kaiser Wilhelm II abdicated, and the <strong>Armistice</strong> took effect on <strong>November 11, 1918</strong>. The 1919 <strong>Treaty of Versailles</strong> punished Germany harshly, planting seeds for World War II.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: VOCABULARY -->
+    <section id="vocab">
+      <h2 class="section-title"><span class="section-tag">Interactive</span> 6. Key Vocabulary (Textbook &amp; Historical Terms)</h2>
+      <p class="vocab-hint">Tap or click any card below to reveal its definition.</p>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </section>
+
+    <!-- SECTION 7: DISCUSSION / CRITICAL THINKING -->
+    <section id="think">
+      <h2 class="section-title"><span class="section-tag">Critical Thinking</span> 7. Textbook &amp; Root-Cause Analysis Questions</h2>
+
+      <div class="think-card">
+        <div class="think-source">Core Analytical Question</div>
+        <div class="think-q">1. Why do historians say the assassination of Archduke Franz Ferdinand was the "excuse" rather than the "true cause" of World War I?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> While Gavrilo Princip's assassination of Archduke Franz Ferdinand on June 28, 1914 triggered the July Crisis, a single political murder would normally have remained a local Balkan dispute. It became a world war because Austria-Hungary used it as a long-awaited pretext to crush Serbian nationalism; Germany gave Austria-Hungary a "blank check" out of fear that Russia would become too strong by 1917; Russia refused to suffer another humiliation after backing down in 1908; and decades of imperialism, naval arms races, and rigid military timetables (like the Schlieffen Plan) locked every major European power into an automatic chain reaction.
+        </div>
+      </div>
+
+      <div class="think-card">
+        <div class="think-source">Imperialism &amp; Tensions</div>
+        <div class="think-q">2. How did the Industrial Revolution drive European empires to expand overseas—and how did that increase tensions between Britain, France, and Germany?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> Industrialized nations needed overseas colonies for raw materials (cotton, rubber, coal, iron ore, gold, wheat) and guaranteed markets for factory goods. Because Germany unified late (1871), Britain and France already controlled the richest colonies. When Kaiser Wilhelm II aggressively expanded Germany's empire and built a rival battleship fleet, Britain and France set aside their own colonial disputes (such as the 1898 Fashoda Crisis) to form the 1904 Entente Cordiale against Germany.
+        </div>
+      </div>
+
+      <div class="think-card">
+        <div class="think-source">Textbook Page 8 — What Do You Think?</div>
+        <div class="think-q">3. Why was a strong navy essential to the British Empire?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> Britain was an island empire relying on sea lanes to connect territories across North America, Africa, Asia, and Australia. Under the "Two-Power Standard," the Royal Navy protected merchant ships carrying vital food and industrial raw materials back to Britain and prevented any rival fleet from blockading British ports.
+        </div>
+      </div>
+
+      <div class="think-card">
+        <div class="think-source">Textbook Page 14 — What Do You Think?</div>
+        <div class="think-q">4. What events made other European powers believe the Russian Empire was weakening before 1914—and how did that ironically push Russia toward war in 1914?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> Russia's defeat by Japan in the 1904–1905 Russo-Japanese War and widespread worker/peasant revolts at home convinced rivals that Russia was weak. Because Russia was forced to back down when Austria-Hungary annexed Bosnia in 1908, Czar Nicholas II felt Russia could not afford another diplomatic retreat in July 1914 without losing its Great Power status—leading him to mobilize early to defend Serbia.
+        </div>
+      </div>
+
+      <div class="think-card">
+        <div class="think-source">Textbook Page 24 — What Do You Think?</div>
+        <div class="think-q">5. Why were dreadnought battleships so important to the Anglo-German naval race?</div>
+        <button class="toggle-btn" onclick="toggleAnswer(this)">Show Sample Answer</button>
+        <div class="sample-answer">
+          <strong>Key Points:</strong> Launched by Britain in 1906, HMS <em>Dreadnought</em> used steam turbines and an all-big-gun battery of 12-inch cannons, instantly making every earlier battleship outdated. This reset the naval balance and ignited a frantic building race (reaching 29 British vs. 17 German dreadnoughts by 1914) that poisoned Anglo-German relations.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: 20-QUESTION INTERACTIVE QUIZ -->
+    <section id="quiz">
+      <h2 class="section-title"><span class="section-tag">Self-Check</span> 8. Practice Quiz (20 Questions)</h2>
+      <div class="quiz-header">
+        <div>
+          <strong>Test Your Mastery:</strong> Pre-War Tensions, Imperialism, July Crisis &amp; Textbook Chapters 1–2
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <span class="score-pill" id="scoreDisplay">Score: 0 / 20</span>
+          <button class="reset-btn" onclick="resetQuiz()">Reset Quiz</button>
+        </div>
+      </div>
+      <div id="quizContainer"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    World War I Study Guide • Synthesizing Textbook Intro &amp; Chapters 1–2 with History.com
+  </footer>
+
+  <script>
+    const vocabData = [
+      { word: "Blank Check (July 1914)", def: "Germany's unconditional promise of military support to Austria-Hungary on July 5, 1914, emboldening Vienna to attack Serbia." },
+      { word: "July Crisis", def: "The 37-day chain of ultimatums, alliance triggers, and military mobilizations between June 28 and August 4, 1914." },
+      { word: "Schlieffen Plan", def: "Germany's rigid military strategy to defeat France quickly by invading neutral Belgium before turning east to fight Russia." },
+      { word: "Weltpolitik", def: "Kaiser Wilhelm II's aggressive 'world policy' seeking overseas colonies and a global navy to match Britain." },
+      { word: "Powder Keg of Europe", def: "Nickname for the Balkans, where collapsing Ottoman rule, Slavic nationalism, and Austro-Russian rivalry threatened to spark war." },
+      { word: "Esprit de revanche", def: "France's intense desire for revenge against Germany after losing the Franco-Prussian War and Alsace-Lorraine in 1871." },
+      { word: "Two-Power Standard", def: "Britain's policy requiring the Royal Navy to remain larger than the next two largest navies combined." },
+      { word: "Dreadnought (1906)", def: "Revolutionary British battleship powered by steam turbines and armed only with 12-inch guns, making older warships obsolete." },
+      { word: "Entente", def: "A 'friendly understanding' between countries (like the 1904 Entente Cordiale) promising mutual support without a rigid treaty." },
+      { word: "Blocs", def: "Competing groups of allied nations dividing Europe into two armed camps: the Triple Alliance and the Triple Entente." },
+      { word: "Nationalism", def: "Intense loyalty to one's nation or ethnic group, fueling both Great Power pride and Balkan independence movements." },
+      { word: "Imperialism", def: "The race by industrial powers to conquer overseas colonies for raw materials, trade markets, and global prestige." },
+      { word: "Militarism", def: "Glorifying military power, expanding standing armies, and letting generals' mobilization timetables dictate diplomacy." },
+      { word: "Artillery & Cavalry", def: "Artillery: Long-range heavy cannons. Cavalry: Horseback soldiers rendered obsolete by machine guns and barbed wire." },
+      { word: "No-man's land", def: "The cratered, barbed-wire-filled strip of ground separating opposing lines of trenches." },
+      { word: "Czar & Serfs", def: "Czar: Emperor of Russia (Nicholas II). Serfs: Poor farm laborers bound to estate land until freed by Czar Alexander II in 1861." },
+      { word: "Abdicated", def: "Formally gave up royal power; Czar Nicholas II (1917) and Kaiser Wilhelm II (1918) both abdicated." },
+      { word: "Industrial Revolution", def: "The 19th-century shift from farming economies to factory mass production of steel, chemicals, railways, and steamships." }
+    ];
+
+    const quizData = [
+      {
+        source: "Root Causes",
+        q: "1. Why do historians view the assassination of Archduke Franz Ferdinand as an 'excuse' rather than the true cause of World War I?",
+        options: [
+          "Because Franz Ferdinand survived the shooting in Sarajevo",
+          "Because Austria-Hungary and Germany had long-standing strategic motives to crush Serbia and strike before Russia grew stronger, using the murder as a pretext",
+          "Because Serbia immediately declared war on Britain and France",
+          "Because none of the European powers had armies in 1914"
+        ],
+        answer: 1,
+        explanation: "Vienna wanted a pretext to destroy Serbian nationalism, and Berlin backed it with a 'blank check' fearing Russia's industrial and military growth by 1917."
+      },
+      {
+        source: "July Crisis",
+        q: "2. What was Germany's 'blank check' in July 1914?",
+        options: [
+          "A loan paid by Germany to rebuild Serbian railways",
+          "Kaiser Wilhelm II's promise of unconditional military support to Austria-Hungary if it moved against Serbia",
+          "Britain's agreement to stay neutral if Germany invaded Belgium",
+          "Russia's payment to France for building factories"
+        ],
+        answer: 1,
+        explanation: "On July 5–6, 1914, Germany assured Austria-Hungary of full backing even if Russia intervened, encouraging Vienna to issue an unacceptable ultimatum."
+      },
+      {
+        source: "July Crisis",
+        q: "3. Why did Germany's Schlieffen Plan make it nearly impossible to keep a Russo-German war localized in Eastern Europe?",
+        options: [
+          "It required Germany to attack France first through neutral Belgium before Russia could fully mobilize",
+          "It required Germany to invade Japan before fighting Russia",
+          "It forbade German troops from using railways",
+          "It ordered Germany to surrender Alsace-Lorraine to France"
+        ],
+        answer: 0,
+        explanation: "Germany's war plan assumed France and Russia would fight together, so mobilizing against Russia automatically meant invading France through Belgium—which also pulled Britain into the war."
+      },
+      {
+        source: "Imperialism",
+        q: "4. Which economic factor most strongly drove European powers to expand their overseas empires in the late 1800s?",
+        options: [
+          "They wanted to abandon factory manufacturing and return to farming",
+          "Industrial factories needed steady overseas raw materials (cotton, rubber, iron, gold) and guaranteed markets for manufactured goods",
+          "They wanted to give colonies full political independence",
+          "European populations were shrinking rapidly"
+        ],
+        answer: 1,
+        explanation: "Industrialization created an intense hunger for overseas raw materials, protected trade ports, and export markets."
+      },
+      {
+        source: "Imperialism",
+        q: "5. Why did Kaiser Wilhelm II's colonial policy ('Weltpolitik') create sharp tension with Britain and France?",
+        options: [
+          "Germany united late in 1871 and aggressively demanded overseas colonies and a large navy after Britain and France had already claimed prime territories",
+          "Germany refused to trade with any country outside Europe",
+          "Germany tried to give its colonies to Russia",
+          "Germany abolished its navy in 1890"
+        ],
+        answer: 0,
+        explanation: "Germany's late arrival to empire-building and naval expansion challenged British sea supremacy and French control in North Africa (Moroccan Crises of 1905 & 1911)."
+      },
+      {
+        source: "Tensions",
+        q: "6. Why was the Balkan region known as the 'Powder Keg of Europe' before 1914?",
+        options: [
+          "It produced all of Europe's gunpowder",
+          "The weakening Ottoman Empire left a power vacuum where Slavic nationalism, Serbia, Austria-Hungary, and Russia collided",
+          "It was completely uninhabited",
+          "Britain and Spain fought over it every summer"
+        ],
+        answer: 1,
+        explanation: "As Ottoman control collapsed, Slavic nationalists backed by Russia clashed with Austria-Hungary's determination to prevent its multi-ethnic empire from breaking apart."
+      },
+      {
+        source: "Tensions",
+        q: "7. Why did Russia feel unable to back down during the July Crisis of 1914?",
+        options: [
+          "Russia had already defeated Germany in 1912",
+          "After losing to Japan (1905) and backing down during the 1908 Bosnian Crisis, Czar Nicholas II feared abandoning Serbia again would destroy Russia's Great Power status",
+          "Russia had a secret military alliance with Austria-Hungary",
+          "Russia wanted Germany to annex Moscow"
+        ],
+        answer: 1,
+        explanation: "Repeated diplomatic and military humiliations made Russian leaders determined to stand firm as protector of Slavic Serbia in July 1914."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "8. Which 1898 clash in Sudan nearly led to war between Britain and France over African trade routes?",
+        options: [
+          "The Boer War",
+          "The Fashoda Crisis",
+          "The Battle of the Marne",
+          "The Gallipoli Campaign"
+        ],
+        answer: 1,
+        explanation: "British gunboats met an outnumbered French force on the White Nile at Fashoda in 1898; France retreated, though the two nations later became allies."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "9. What was 'esprit de revanche' in France before World War I?",
+        options: [
+          "France's desire for revenge against Germany after losing the Franco-Prussian War and Alsace-Lorraine in 1871",
+          "France's plan to abolish its republic and crown a German king",
+          "A peace treaty signed between Paris and Berlin",
+          "France's policy of staying out of all European alliances"
+        ],
+        answer: 0,
+        explanation: "The humiliating siege of Paris and loss of Alsace-Lorraine in 1871 left deep French resentment toward Germany."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "10. Which three monarchs at King Edward VII's 1910 funeral were all grandsons of Queen Victoria?",
+        options: [
+          "King George V (Britain), Czar Nicholas II (Russia), and Kaiser Wilhelm II (Germany)",
+          "Franz Joseph I, Napoleon III, and Otto von Bismarck",
+          "Sultan Mehmed V, Kaiser Karl, and King George V",
+          "Czar Alexander II, Kaiser Wilhelm I, and King Edward VII"
+        ],
+        answer: 0,
+        explanation: "Despite being first cousins, George V, Nicholas II, and Wilhelm II led the rival empires that went to war in 1914."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "11. Why did the Austro-Hungarian army struggle with internal coordination?",
+        options: [
+          "It had no officers",
+          "It was divided into three separate armies whose soldiers spoke many different languages",
+          "It refused to use rifles or artillery",
+          "It was commanded directly by the British Royal Navy"
+        ],
+        answer: 1,
+        explanation: "Austria-Hungary's dual monarchy maintained Austrian, Hungarian, and Imperial armies with soldiers speaking over a dozen languages."
+      },
+      {
+        source: "Textbook Ch. 1",
+        q: "12. Who were the Young Turks, who deposed the Ottoman sultan in 1909?",
+        options: [
+          "Russian revolutionaries led by Lenin",
+          "Ottoman military officers led by Enver Pasha who wanted a modern, centralized, more secular state",
+          "British naval officers stationed in Egypt",
+          "Serbian nationalists in Sarajevo"
+        ],
+        answer: 1,
+        explanation: "Led by Ismail Enver Pasha, the Young Turks sought to modernize the declining Ottoman Empire and later signed a secret alliance with Germany in August 1914."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "13. By 1913, German industry surpassed Britain and led Europe in which two materials critical for weapons and ammunition?",
+        options: [
+          "Rubber and silk",
+          "Chemicals and steel",
+          "Cotton and wheat",
+          "Gold and timber"
+        ],
+        answer: 1,
+        explanation: "Germany's leadership in steel and chemicals gave it massive capacity to manufacture artillery, shells, and explosives."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "14. What was Britain's 'Two-Power Standard'?",
+        options: [
+          "A law requiring two prime ministers to run Britain",
+          "A naval policy requiring the Royal Navy to be bigger than the next two largest navies combined",
+          "An agreement to split Africa equally with Germany",
+          "A factory law limiting workers to two shifts"
+        ],
+        answer: 1,
+        explanation: "In the early 1900s, this meant Britain's navy had to exceed the combined fleets of Germany and Russia."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "15. Why did Britain's 1906 HMS Dreadnought intensify the Anglo-German naval race?",
+        options: [
+          "It was the first aircraft carrier",
+          "Powered by steam turbines and armed exclusively with 12-inch guns, it made all earlier battleships obsolete and started a race to build dreadnoughts",
+          "It was sold to Germany by Admiral Fisher",
+          "It could travel on land as well as water"
+        ],
+        answer: 1,
+        explanation: "Because HMS Dreadnought outclassed every existing warship, Britain and Germany raced to build fleets of the new design (29 vs. 17 by 1914)."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "16. What was 'The Great Game' mentioned in Chapter 2?",
+        options: [
+          "A nearly 100-year rivalry between Britain and Russia over territory in Asia (Afghanistan, Tibet, Persia, Mongolia)",
+          "A football tournament between British and German sailors",
+          "Bismarck's plan to unite Prussia and Austria",
+          "The 1916 Battle of the Somme"
+        ],
+        answer: 0,
+        explanation: "Britain feared Russian expansion toward British India until Germany's rise convinced both powers to settle their Asian disputes in the 1907 Anglo-Russian Entente."
+      },
+      {
+        source: "Textbook Ch. 2",
+        q: "17. Why did Italy join Germany and Austria-Hungary to form the Triple Alliance in 1882—and why did it switch sides in 1915?",
+        options: [
+          "It joined in 1882 over a colonial dispute with France in North Africa, but stayed neutral in 1914 and joined the Allies in 1915 for promised territory",
+          "It joined in 1882 to invade Russia, and switched sides because Germany sank Italian ships",
+          "It never joined the Triple Alliance",
+          "It was conquered by Britain in 1914"
+        ],
+        answer: 0,
+        explanation: "Italy argued that Austria-Hungary's attack on Serbia was offensive rather than defensive, staying neutral in 1914 before joining the Allies in 1915."
+      },
+      {
+        source: "History.com",
+        q: "18. Which battle in September 1914 halted Germany's advance on Paris and locked the Western Front into trench warfare?",
+        options: [
+          "The Battle of Verdun",
+          "The First Battle of the Marne",
+          "The Battle of Gallipoli",
+          "The Battle of Jutland"
+        ],
+        answer: 1,
+        explanation: "Allied forces stopped the German army at the Marne River in September 1914, ending hopes of a quick German victory."
+      },
+      {
+        source: "History.com",
+        q: "19. Which two events pushed the United States to enter World War I on the Allied side in April 1917?",
+        options: [
+          "The Fashoda Crisis and the Boer War",
+          "Germany's unrestricted submarine warfare and the intercepted Zimmermann Telegram to Mexico",
+          "The assassination of Czar Nicholas II and the fall of London",
+          "The 1878 Factory Acts and the Russo-Japanese War"
+        ],
+        answer: 1,
+        explanation: "Germany resumed unrestricted U-boat attacks on merchant ships and secretly invited Mexico to ally against the U.S. in the Zimmermann Telegram."
+      },
+      {
+        source: "History.com",
+        q: "20. What treaty officially ended the state of war between Germany and the Allied Powers in June 1919?",
+        options: [
+          "The Treaty of Brest-Litovsk",
+          "The Entente Cordiale",
+          "The Treaty of Versailles",
+          "The Dual Alliance"
+        ],
+        answer: 2,
+        explanation: "Following the November 11, 1918 Armistice, the 1919 Treaty of Versailles imposed heavy reparations, military limits, and territorial losses on Germany."
+      }
+    ];
+
+    // Render Vocab Cards
+    const vocabGrid = document.getElementById("vocabGrid");
+    vocabData.forEach(item => {
+      const card = document.createElement("div");
+      card.className = "vocab-card";
+      card.innerHTML = `
+        <div class="vocab-word">${item.word} <span>Tap</span></div>
+        <div class="vocab-def">${item.def}</div>
+      `;
+      card.addEventListener("click", () => card.classList.toggle("open"));
+      vocabGrid.appendChild(card);
+    });
+
+    // Toggle Sample Answer
+    function toggleAnswer(btn) {
+      const ans = btn.nextElementSibling;
+      ans.classList.toggle("visible");
+      btn.textContent = ans.classList.contains("visible") ? "Hide Sample Answer" : "Show Sample Answer";
+    }
+
+    // Render Quiz
+    let score = 0;
+    const quizContainer = document.getElementById("quizContainer");
+    const scoreDisplay = document.getElementById("scoreDisplay");
+
+    function renderQuiz() {
+      score = 0;
+      scoreDisplay.textContent = `Score: 0 / ${quizData.length}`;
+      quizContainer.innerHTML = "";
+
+      quizData.forEach((item) => {
+        const box = document.createElement("div");
+        box.className = "q-box";
+
+        const title = document.createElement("div");
+        title.className = "q-title";
+        title.innerHTML = `<span class="q-tag">${item.source}</span> ${item.q}`;
+        box.appendChild(title);
+
+        const optsWrap = document.createElement("div");
+        optsWrap.className = "options";
+
+        const feedback = document.createElement("div");
+        feedback.className = "feedback";
+        feedback.textContent = item.explanation;
+
+        item.options.forEach((optText, optIdx) => {
+          const btn = document.createElement("button");
+          btn.className = "opt-btn";
+          btn.textContent = optText;
+
+          btn.addEventListener("click", () => {
+            const allBtns = optsWrap.querySelectorAll(".opt-btn");
+            allBtns.forEach(b => b.disabled = true);
+
+            if (optIdx === item.answer) {
+              btn.classList.add("correct");
+              score++;
+              scoreDisplay.textContent = `Score: ${score} / ${quizData.length}`;
+            } else {
+              btn.classList.add("wrong");
+              allBtns[item.answer].classList.add("correct");
+            }
+            feedback.classList.add("show");
+          });
+
+          optsWrap.appendChild(btn);
+        });
+
+        box.appendChild(optsWrap);
+        box.appendChild(feedback);
+        quizContainer.appendChild(box);
+      });
+    }
+
+    function resetQuiz() {
+      renderQuiz();
+      document.getElementById("quiz").scrollIntoView({ behavior: "smooth" });
+    }
+
+    renderQuiz();
+  </script>
+</body>
+</html>
